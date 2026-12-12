@@ -19,17 +19,11 @@ I’m interested in building reliable software and understanding the algorithms 
 
 ## 🚀 Featured work
 
-<a href="https://github.com/VIHAN-07/congestion-routhing-games">
-  <img src="./assets/routing.svg" width="100%" alt="Congestion Routing Games — Nash equilibria, exact social-cost optimization and synthetic benchmarks. Python, NumPy, SciPy, Nashpy.">
+<a href="https://github.com/VIHAN-07/BDD_backend">
+  <img src="./assets/bdd.svg" width="100%" alt="Pictoreal Blood Donation Drive — collaborative platform; backend login service and CORS integration using Node.js, Express.js and JWT.">
 </a>
 
-[Repository](https://github.com/VIHAN-07/congestion-routhing-games) · [Reproducibility report](https://github.com/VIHAN-07/congestion-routhing-games/blob/main/audit/REPORT.md) · [Benchmark data](https://github.com/VIHAN-07/congestion-routhing-games/tree/main/audit/results)
-
-<a href="https://github.com/VIHAN-07/musicgen">
-  <img src="./assets/music.svg" width="100%" alt="MusicGen — experimental hybrid LSTM–Transformer pitch prediction on synthetic data. Python, TensorFlow and Keras.">
-</a>
-
-[Repository](https://github.com/VIHAN-07/musicgen) · [Technical report](https://github.com/VIHAN-07/musicgen/blob/master/docs/research_documentation.md) · [Experimental results](https://github.com/VIHAN-07/musicgen/tree/master/audit/results)
+[Public backend fork](https://github.com/VIHAN-07/BDD_backend) · [Original backend](https://github.com/ManasGawali/BDD_backend) · [My backend contribution](https://github.com/VIHAN-07/BDD_backend/commit/4ce36a57c2fd18cedddbd51cc787bc67c6efc2ef)
 
 <a href="https://github.com/VIHAN-07/cold-email-generator">
   <img src="./assets/email.svg" width="100%" alt="Cold Email Generator — context-aware outreach drafts from relevant portfolio entries. LangChain, ChromaDB and Streamlit.">
@@ -37,11 +31,17 @@ I’m interested in building reliable software and understanding the algorithms 
 
 [Repository](https://github.com/VIHAN-07/cold-email-generator)
 
-<a href="https://github.com/VIHAN-07/BDD_backend">
-  <img src="./assets/bdd.svg" width="100%" alt="Pictoreal Blood Donation Drive — collaborative platform; backend login service and CORS integration using Node.js, Express.js and JWT.">
+<a href="https://github.com/VIHAN-07/musicgen">
+  <img src="./assets/music.svg" width="100%" alt="MusicGen — experimental hybrid LSTM–Transformer pitch prediction on synthetic data. Python, TensorFlow and Keras.">
 </a>
 
-[Public backend fork](https://github.com/VIHAN-07/BDD_backend) · [Original backend](https://github.com/ManasGawali/BDD_backend) · [My backend contribution](https://github.com/VIHAN-07/BDD_backend/commit/4ce36a57c2fd18cedddbd51cc787bc67c6efc2ef)
+[Repository](https://github.com/VIHAN-07/musicgen) · [Technical report](https://github.com/VIHAN-07/musicgen/blob/master/docs/research_documentation.md) · [Experimental results](https://github.com/VIHAN-07/musicgen/tree/master/audit/results)
+
+<a href="https://github.com/VIHAN-07/congestion-routhing-games">
+  <img src="./assets/routing.svg" width="100%" alt="Congestion Routing Games — Nash equilibria, exact social-cost optimization and synthetic benchmarks. Python, NumPy, SciPy, Nashpy.">
+</a>
+
+[Repository](https://github.com/VIHAN-07/congestion-routhing-games) · [Reproducibility report](https://github.com/VIHAN-07/congestion-routhing-games/blob/main/audit/REPORT.md) · [Benchmark data](https://github.com/VIHAN-07/congestion-routhing-games/tree/main/audit/results)
 
 The two experimental research prototypes include reproducibility reports, automated tests, raw benchmark outputs and documented limitations. Their synthetic evaluations are not published research or evidence of real-world superiority.
 
