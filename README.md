@@ -31,7 +31,7 @@ During my internship, I contributed to the **CIE Rubric Platform**, working on r
 
 - Selected among the **top 100 of 3,000+ applicants** for the BNY Mellon Career Catalyst Speed Mentoring Series (April 2025).
 - Organized and delivered technical SIG sessions for audiences of 100–220+ attendees.
-- Served as Production Head at Pictoreal Magazine Club, supporting campus event and media initiatives.
+- Served as Production Head at [Pictoreal Magazine Club (@Pictoreal-Organization)](https://github.com/Pictoreal-Organization), supporting campus event and media initiatives.
 
 ## 🚀 Featured work
 
