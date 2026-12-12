@@ -13,9 +13,25 @@
 
 ## ✨ About me
 
-I’m interested in building reliable software and understanding the algorithms that power it. I focus on **Java, SQL, databases and algorithmic problem solving**, and explore applied machine learning, retrieval-augmented generation and computational game theory through hands-on projects.
+Final-year **B.E. Information Technology** student at **Pune Institute of Computer Technology (PICT)**, Pune, graduating in 2027. I enjoy building reliable software and understanding the algorithms that power it, with a focus on Java, SQL, databases and algorithmic problem solving.
 
 > Build thoughtfully. Test rigorously. Learn continuously.
+
+## 🎓 Education & experience
+
+| | |
+| --- | --- |
+| **Education** | B.E. Information Technology · PICT, Pune (2023–2027) |
+| **CGPA** | **8.67 / 10** |
+| **Internship** | Full Stack Developer Intern (In-House), PICT · Feb–Apr 2026 |
+
+During my internship, I contributed to the **CIE Rubric Platform**, working on role-based assessment workflows, backend APIs, MongoDB schemas and institutional reporting.
+
+## 🏅 Achievements & leadership
+
+- Selected among the **top 100 of 3,000+ applicants** for the BNY Mellon Career Catalyst Speed Mentoring Series (April 2025).
+- Organized and delivered technical SIG sessions for audiences of 100–220+ attendees.
+- Served as Production Head at Pictoreal Magazine Club, supporting campus event and media initiatives.
 
 ## 🚀 Featured work
 
