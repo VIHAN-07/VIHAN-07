@@ -37,6 +37,12 @@ I’m interested in building reliable software and understanding the algorithms 
 
 [Repository](https://github.com/VIHAN-07/cold-email-generator)
 
+<a href="https://github.com/VIHAN-07/BDD_backend">
+  <img src="./assets/bdd.svg" width="100%" alt="Pictoreal Blood Donation Drive — collaborative platform; backend login service and CORS integration using Node.js, Express.js and JWT.">
+</a>
+
+[Public backend fork](https://github.com/VIHAN-07/BDD_backend) · [Original backend](https://github.com/ManasGawali/BDD_backend) · [My backend contribution](https://github.com/VIHAN-07/BDD_backend/commit/4ce36a57c2fd18cedddbd51cc787bc67c6efc2ef)
+
 The two experimental research prototypes include reproducibility reports, automated tests, raw benchmark outputs and documented limitations. Their synthetic evaluations are not published research or evidence of real-world superiority.
 
 ## 🛠️ Tech toolbox
