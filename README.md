@@ -9,6 +9,9 @@
   <a href="#-featured-work">
     <img src="https://img.shields.io/badge/FEATURED%20WORK-16899D?style=for-the-badge&logo=codefactor&logoColor=white" alt="Featured work">
   </a>
+  <a href="https://github.com/VIHAN-07/VIHAN-07/raw/main/assets/Vihan_Wani_Resume.pdf">
+    <img src="https://img.shields.io/badge/DOWNLOAD%20RESUME-PDF-238636?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white" alt="Download Resume PDF">
+  </a>
 </p>
 
 ## ✨ About me
