@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Vihan Wani — Software Engineering, Algorithms, Applied AI</title>
+  <desc id="desc">A dark indigo gradient banner with colorful moving signal lines and a constellation of connected nodes.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0a1025"/>
+      <stop offset=".52" stop-color="#18143e"/>
+      <stop offset="1" stop-color="#102a3a"/>
+    </linearGradient>
+    <linearGradient id="spectrum" x1="0" x2="1">
+      <stop stop-color="#76edff"/>
+      <stop offset=".46" stop-color="#ae8bff"/>
+      <stop offset="1" stop-color="#fa87c1"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#945ffa" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#945ffa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanHalo">
+      <stop stop-color="#39d6d5" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#39d6d5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c3c9ff" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="960" height="300" rx="24"/></clipPath>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+    <style>
+      .signal { stroke-dasharray: 8 17; animation: flow 13s linear infinite; }
+      .orbit { transform-origin: 760px 150px; animation: spin 40s linear infinite; }
+      .pulse { animation: breathe 4s ease-in-out infinite; }
+      @keyframes flow { to { stroke-dashoffset: -150; } }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes breathe { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .signal,.orbit,.pulse { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="300" fill="url(#base)"/>
+    <rect width="960" height="300" fill="url(#grid)"/>
+    <ellipse cx="170" cy="0" rx="450" ry="270" fill="url(#halo)"/>
+    <ellipse cx="860" cy="255" rx="420" ry="250" fill="url(#cyanHalo)"/>
+    <path d="M0 260 C210 204 295 330 520 258 S780 200 960 242" fill="none" stroke="#8a84d0" stroke-opacity=".27" stroke-width="1.5"/>
+    <path d="M0 260 C210 204 295 330 520 258 S780 200 960 242" fill="none" stroke="#68e0ec" stroke-opacity=".65" stroke-width="1.5" class="signal"/>
+    <path d="M0 282H960" stroke="url(#spectrum)" stroke-width="4" opacity=".94"/>
+    <!-- Decorative network -->
+    <g transform="translate(0 0)">
+      <circle cx="760" cy="150" r="104" fill="none" stroke="#aca3ff" stroke-opacity=".14"/>
+      <circle cx="760" cy="150" r="82" fill="none" stroke="#92e9f2" stroke-opacity=".33" stroke-dasharray="3 8"/>
+      <g class="orbit">
+        <circle cx="760" cy="46" r="5" fill="#82e9fc" class="pulse"/>
+        <circle cx="864" cy="150" r="3.5" fill="#c1a5ff"/>
+        <circle cx="760" cy="254" r="4" fill="#ff95c8"/>
+        <circle cx="656" cy="150" r="3" fill="#7ff3d7"/>
+      </g>
+      <g fill="none" stroke="#b6bdfa" stroke-width="1.2" opacity=".64">
+        <path d="M691 104L760 77L834 111L824 181L760 224L688 191Z"/>
+        <path d="M691 104L824 181M834 111L688 191M760 77V224M691 104L760 150L834 111M688 191L760 150L824 181"/>
+      </g>
+      <g fill="#141d3d" stroke-width="2">
+        <circle cx="691" cy="104" r="7" stroke="#74e2fa"/>
+        <circle cx="760" cy="77" r="8" stroke="#b197ff"/>
+        <circle cx="834" cy="111" r="7" stroke="#f88cbf"/>
+        <circle cx="824" cy="181" r="7" stroke="#82e9d3"/>
+        <circle cx="760" cy="224" r="8" stroke="#a89afa"/>
+        <circle cx="688" cy="191" r="7" stroke="#7edaf8"/>
+      </g>
+      <circle cx="760" cy="150" r="21" fill="#728bff" opacity=".55" filter="url(#glow)" class="pulse"/>
+      <circle cx="760" cy="150" r="23" fill="#151e3b" stroke="url(#spectrum)" stroke-width="2.5"/>
+      <path d="M755 141L746 150L755 159M765 141L774 150L765 159" stroke="#eef5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <text x="46" y="53" fill="#8ce4f5" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" letter-spacing="3" font-weight="700">HELLO, WORLD.</text>
+    <rect x="46" y="70" width="76" height="4" rx="2" fill="url(#spectrum)"/>
+    <text x="46" y="139" fill="#f5f7ff" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="800" letter-spacing="-2">Vihan Wani</text>
+    <text x="47" y="179" fill="#e0defd" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600">Software Engineering · Algorithms · Applied AI</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">
+      <rect x="46" y="201" width="119" height="32" rx="16" fill="#16364e" stroke="#53c9df" stroke-opacity=".7"/>
+      <circle cx="61" cy="217" r="4" fill="#78e5f4"/>
+      <text x="73" y="222" fill="#a7effb">JAVA + SQL</text>
+      <rect x="176" y="201" width="160" height="32" rx="16" fill="#2e2453" stroke="#a58aff" stroke-opacity=".7"/>
+      <circle cx="191" cy="217" r="4" fill="#bba3ff"/>
+      <text x="203" y="222" fill="#e0d6ff">PROBLEM SOLVING</text>
+      <rect x="347" y="201" width="151" height="32" rx="16" fill="#30233e" stroke="#f28fbe" stroke-opacity=".7"/>
+      <circle cx="362" cy="217" r="4" fill="#ff9ac7"/>
+      <text x="374" y="222" fill="#ffd1e7">ML EXPLORATION</text>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="958.5" height="298.5" rx="23.25" fill="none" stroke="#a7a1e9" stroke-opacity=".4" stroke-width="1.5"/>
+</svg>

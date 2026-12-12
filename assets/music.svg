@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 158" role="img" aria-labelledby="title description">
+  <title id="title">MusicGen</title>
+  <desc id="description">Hybrid LSTM–Transformer pitch prediction with baselines and ablations. Technologies: PYTHON  ·  TENSORFLOW  ·  KERAS.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111a2e"/><stop offset="1" stop-color="#1d2640"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#c6a5ff"/><stop offset="1" stop-color="#fb8fc7"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#c6a5ff" stop-opacity=".23"/><stop offset="1" stop-color="#c6a5ff" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect x="0" y="0" width="960" height="158" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="158" rx="18" fill="url(#bg)"/>
+    <ellipse cx="833" cy="77" rx="205" ry="121" fill="url(#spot)"/>
+    <rect width="7" height="158" fill="url(#accent)"/>
+    <path d="M695 0L620 158M736 0L661 158M777 0L702 158" stroke="#ffffff" stroke-opacity=".04" stroke-width="1"/>
+    <text x="30" y="32" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.6" fill="#c6a5ff">02 / EXPERIMENTAL MACHINE LEARNING</text>
+    <text x="30" y="65" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="750" fill="#f7f8ff">MusicGen</text>
+    <text x="30" y="92" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#c6d1e6">Hybrid LSTM–Transformer pitch prediction with baselines and ablations.</text>
+    <g transform="translate(30 110)">
+      <rect width="256.5" height="28" rx="8" fill="#c6a5ff" fill-opacity=".1" stroke="#c6a5ff" stroke-opacity=".5"/>
+      <text x="12" y="19" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12.5" font-weight="600" fill="#c6a5ff">PYTHON  ·  TENSORFLOW  ·  KERAS</text>
+    </g>
+    <g transform="translate(737 37)"><path d="M0 40H148M0 21H148M0 59H148" stroke="#ab9bd9" stroke-opacity=".2" stroke-width="1"/><g fill="#c6a5ff"><rect x="3" y="28" width="14" height="24" rx="5"/><rect x="24" y="16" width="14" height="48" rx="5"/><rect x="45" y="6" width="14" height="68" rx="5"/><rect x="66" y="21" width="14" height="38" rx="5"/><rect x="87" y="12" width="14" height="56" rx="5"/><rect x="108" y="29" width="14" height="22" rx="5"/><rect x="129" y="22" width="14" height="36" rx="5"/></g><path d="M3 28C31 0 44 1 60 27S99 78 146 22" fill="none" stroke="#fa9fc6" stroke-width="2" stroke-linecap="round"/></g>
+    <g transform="translate(915 22)" stroke="#fb8fc7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M1 12L13 0M5 0H13V8"/>
+    </g>
+  </g>
+  <rect x=".6" y=".6" width="958.8" height="156.8" rx="17.4" fill="none" stroke="#c6a5ff" stroke-opacity=".35" stroke-width="1.2"/>
+</svg>

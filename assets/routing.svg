@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 158" role="img" aria-labelledby="title description">
+  <title id="title">Congestion Routing Games</title>
+  <desc id="description">Nash equilibria, exact social-cost optimization and synthetic benchmarks. Technologies: PYTHON  ·  NUMPY  ·  SCIPY  ·  NASHPY.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111a2e"/><stop offset="1" stop-color="#1d2640"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#7ce7f4"/><stop offset="1" stop-color="#68f4c0"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#7ce7f4" stop-opacity=".23"/><stop offset="1" stop-color="#7ce7f4" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect x="0" y="0" width="960" height="158" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="158" rx="18" fill="url(#bg)"/>
+    <ellipse cx="833" cy="77" rx="205" ry="121" fill="url(#spot)"/>
+    <rect width="7" height="158" fill="url(#accent)"/>
+    <path d="M695 0L620 158M736 0L661 158M777 0L702 158" stroke="#ffffff" stroke-opacity=".04" stroke-width="1"/>
+    <text x="30" y="32" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.6" fill="#7ce7f4">01 / ALGORITHMS &amp; GAME THEORY</text>
+    <text x="30" y="65" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="750" fill="#f7f8ff">Congestion Routing Games</text>
+    <text x="30" y="92" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#c6d1e6">Nash equilibria, exact social-cost optimization and synthetic benchmarks.</text>
+    <g transform="translate(30 110)">
+      <rect width="301.5" height="28" rx="8" fill="#7ce7f4" fill-opacity=".1" stroke="#7ce7f4" stroke-opacity=".5"/>
+      <text x="12" y="19" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12.5" font-weight="600" fill="#7ce7f4">PYTHON  ·  NUMPY  ·  SCIPY  ·  NASHPY</text>
+    </g>
+    <g transform="translate(735 21)" stroke-linecap="round" stroke-linejoin="round"><path d="M17 58L75 12L140 58L75 105L17 58M17 58H140M75 12V105" fill="none" stroke="#55cce3" stroke-opacity=".65" stroke-width="1.5"/><path d="M17 58L75 12L140 58" fill="none" stroke="#80f5c9" stroke-width="3"/><g fill="#16263c" stroke="#7ce7f4" stroke-width="2"><circle cx="17" cy="58" r="9"/><circle cx="75" cy="12" r="10"/><circle cx="140" cy="58" r="9"/><circle cx="75" cy="105" r="10"/></g><circle cx="75" cy="58" r="6" fill="#7ce7f4"/></g>
+    <g transform="translate(915 22)" stroke="#68f4c0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M1 12L13 0M5 0H13V8"/>
+    </g>
+  </g>
+  <rect x=".6" y=".6" width="958.8" height="156.8" rx="17.4" fill="none" stroke="#7ce7f4" stroke-opacity=".35" stroke-width="1.2"/>
+</svg>
