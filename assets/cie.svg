@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 158" role="img" aria-labelledby="title desc">
+  <title id="title">PICT Smart CIE Evaluation Platform</title>
+  <desc id="desc">Internship team project for rubric-based academic assessment, faculty workflows and reporting. MERN, MongoDB, Docker and JWT.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111d2d"/><stop offset="1" stop-color="#193446"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#77deff"/><stop offset="1" stop-color="#70efc9"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#70e9dc" stop-opacity=".22"/><stop offset="1" stop-color="#70e9dc" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="960" height="158" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="158" rx="18" fill="url(#bg)"/>
+    <ellipse cx="833" cy="77" rx="205" ry="121" fill="url(#spot)"/>
+    <rect width="7" height="158" fill="url(#accent)"/>
+    <path d="M695 0L620 158M736 0L661 158M777 0L702 158" stroke="#fff" stroke-opacity=".04"/>
+    <text x="30" y="32" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.6" fill="#77deff">01 / INTERNSHIP &amp; COLLABORATIVE SOFTWARE</text>
+    <text x="30" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="750" fill="#f7f8ff">PICT Smart CIE Evaluation Platform</text>
+    <text x="30" y="92" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#c6dce8">Rubric-based assessment, faculty workflows and institutional reporting.</text>
+    <g transform="translate(30 110)">
+      <rect width="305" height="28" rx="8" fill="#77deff" fill-opacity=".1" stroke="#77deff" stroke-opacity=".5"/>
+      <text x="12" y="19" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12.5" font-weight="600" fill="#96eaff">MERN  ·  MONGODB  ·  DOCKER  ·  JWT</text>
+    </g>
+    <g transform="translate(746 24)">
+      <rect x="0" y="2" width="139" height="108" rx="11" fill="#192a39" stroke="#77deff" stroke-width="1.7"/>
+      <rect x="0" y="2" width="139" height="22" rx="11" fill="#2b4555"/>
+      <circle cx="12" cy="13" r="2.7" fill="#70efc9"/><circle cx="21" cy="13" r="2.7" fill="#77deff"/>
+      <path d="M12 38H125M12 56H125M12 74H125M12 92H125M48 31V100M91 31V100" stroke="#9fced8" stroke-opacity=".5" stroke-width="1.2"/>
+      <g fill="#70efc9"><rect x="18" y="43" width="24" height="6" rx="3"/><rect x="57" y="43" width="24" height="6" rx="3"/><rect x="100" y="43" width="18" height="6" rx="3"/><rect x="18" y="61" width="24" height="6" rx="3"/><rect x="57" y="61" width="13" height="6" rx="3"/><rect x="100" y="61" width="20" height="6" rx="3"/></g>
+      <circle cx="119" cy="90" r="17" fill="#203b49" stroke="#70efc9" stroke-width="2"/><path d="m112 90 5 5 9-11" fill="none" stroke="#9affdf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(915 22)" stroke="#77deff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M1 12L13 0M5 0H13V8"/></g>
+  </g>
+  <rect x=".6" y=".6" width="958.8" height="156.8" rx="17.4" fill="none" stroke="#77deff" stroke-opacity=".35" stroke-width="1.2"/>
+</svg>

@@ -28,7 +28,7 @@ Final-year **B.E. Information Technology** student at **Pune Institute of Comput
 | **CGPA** | **8.67 / 10** |
 | **Internship** | Full Stack Developer Intern (In-House), PICT · Feb–Apr 2026 |
 
-During my internship, I contributed to the **CIE Rubric Platform**, working on role-based assessment workflows, backend APIs, MongoDB schemas and institutional reporting.
+During my internship, I contributed to the **[CIE Rubric Platform](https://github.com/VIHAN-07/CIE-PLATFORM)**, working on role-based assessment workflows, backend APIs, MongoDB schemas and institutional reporting.
 
 ## 🏅 Achievements & leadership
 
@@ -37,6 +37,12 @@ During my internship, I contributed to the **CIE Rubric Platform**, working on r
 - Served as Production Head at [Pictoreal Magazine Club (@Pictoreal-Organization)](https://github.com/Pictoreal-Organization), supporting campus event and media initiatives.
 
 ## 🚀 Featured work
+
+<a href="https://github.com/VIHAN-07/CIE-PLATFORM">
+  <img src="./assets/cie.svg" width="100%" alt="PICT Smart CIE Evaluation Platform — collaborative internship project for rubric-based assessment, faculty workflows, and reporting. MERN, MongoDB, Docker and JWT.">
+</a>
+
+[Original public repository](https://github.com/VIHAN-07/CIE-PLATFORM) · [Extended version (private)](https://github.com/VIHAN-07/CIE-PLATFORM-EXTENDED)
 
 <a href="https://github.com/VIHAN-07/BDD_backend">
   <img src="./assets/bdd.svg" width="100%" alt="Pictoreal Blood Donation Drive — collaborative platform; backend login service and CORS integration using Node.js, Express.js and JWT.">
