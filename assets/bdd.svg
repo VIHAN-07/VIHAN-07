@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 158" role="img" aria-labelledby="title description">
+  <title id="title">Pictoreal Blood Donation Drive</title>
+  <desc id="description">Collaborative blood donation platform. Backend login service and frontend-backend CORS integration. Node.js, Express and JWT.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#181927"/><stop offset="1" stop-color="#352337"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#ff91b2"/><stop offset="1" stop-color="#ff6b81"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#ff7193" stop-opacity=".26"/><stop offset="1" stop-color="#ff7193" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="960" height="158" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="158" rx="18" fill="url(#bg)"/>
+    <ellipse cx="833" cy="77" rx="205" ry="121" fill="url(#spot)"/>
+    <rect width="7" height="158" fill="url(#accent)"/>
+    <path d="M695 0L620 158M736 0L661 158M777 0L702 158" stroke="#fff" stroke-opacity=".04" stroke-width="1"/>
+    <text x="30" y="32" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.6" fill="#ff9ab6">04 / COLLABORATIVE SOFTWARE</text>
+    <text x="30" y="65" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="750" fill="#f7f8ff">Pictoreal Blood Donation Drive</text>
+    <text x="30" y="92" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#e4c9d7">Backend login service and frontend–backend integration.</text>
+    <g transform="translate(30 110)">
+      <rect width="320" height="28" rx="8" fill="#ff91b2" fill-opacity=".1" stroke="#ff91b2" stroke-opacity=".5"/>
+      <text x="12" y="19" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12.5" font-weight="600" fill="#ffacc4">NODE.JS  ·  EXPRESS  ·  JWT  ·  CORS</text>
+    </g>
+    <g transform="translate(771 20)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M54 5C42 26 15 49 15 75a39 39 0 0 0 78 0C93 49 66 26 54 5Z" fill="#51293e" stroke="#ff91b2" stroke-width="2.4"/>
+      <path d="M34 74H44L50 61L57 87L64 74H75" fill="none" stroke="#ffc4d4" stroke-width="2.6"/>
+      <circle cx="108" cy="31" r="17" fill="#412638" stroke="#ff91b2" stroke-width="2"/>
+      <path d="M108 23V39M100 31H116" stroke="#ffacc4" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(915 22)" stroke="#ff91b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M1 12L13 0M5 0H13V8"/></g>
+  </g>
+  <rect x=".6" y=".6" width="958.8" height="156.8" rx="17.4" fill="none" stroke="#ff91b2" stroke-opacity=".35" stroke-width="1.2"/>
+</svg>
